@@ -1,1 +1,3 @@
-static\_site\_generators\_review
+# static\_site\_generators\_review
+
+<table><tbody><tr><td>eval</td><td>name</td><td>type</td><td>back-end</td><td>mermaid</td><td>wysiwyg</td><td>comment</td></tr><tr><td>maybe...</td><td>HedgeDoc</td><td>web</td><td>db</td><td>yes</td><td>yes</td><td>real-time collaborative markdown notes. very, very eye-catchy.</td></tr><tr><td>skip</td><td>CodiMD (HackMD, HedgeDoc family)</td><td>web</td><td>db</td><td>yes</td><td>yes</td><td>HedgeDoc family. Allow export all pages.</td></tr><tr><td>skip</td><td>MoinMoin</td><td>web wiki</td><td>fs</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>skip</td><td>Dokuwiki</td><td>web wiki</td><td>fs</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>jekyll</td><td>web</td><td>fs</td><td>yes jekyll-spaceship</td><td>yes jekyll-admin</td><td>&nbsp;</td></tr></tbody></table>
